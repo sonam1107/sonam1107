@@ -1,0 +1,34 @@
+# Hi, I'm Sonam Sikarwar 👋
+
+I'm a student developer. I build web applications with **PHP, MySQL and JavaScript**, and I practise **data structures and algorithms in C++**.
+
+## 🛠️ Skills
+
+- **Languages:** C++ · PHP · JavaScript · HTML · CSS · SQL
+- **Databases:** MySQL
+- **Tools:** Git · GitHub · XAMPP · VS Code
+
+## 🚀 Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [IPS School Website](https://github.com/sonam1107/ips-school-website) | School website with online admissions, parent / staff / admin roles, fee receipts, English / Hindi and dark mode | PHP, MySQL, JavaScript |
+| [Class Management System](https://github.com/sonam1107/class_management) | College app to add, edit, delete and search departments, courses, classes and faculty | PHP, MySQL, JavaScript |
+| [Spandan 2K26](https://github.com/sonam1107/Spandan_in_PIMRG) | Website for a college fest: event pages with posters, live countdowns, prizes and coordinators | HTML, CSS, JavaScript |
+| [DSA Programs](https://github.com/sonam1107/dsa_programs) | Data structures and algorithms practice | C++ |
+
+## 📜 Certificates
+
+| Course | Issued by | Completed | Length |
+| --- | --- | --- | --- |
+| Data Structures and Algorithms: Deep Dive into DSA using C++ · [verify](https://ude.my/UC-79620fae-c201-4f52-ba2f-c7a08a26f154) | Udemy · Himayatullah Sharief | April 15, 2026 | 50 hours |
+| Beginning C++ Programming: From Beginner to Beyond | Udemy · Tim Buchalka's Learn Programming Academy, Dr. Frank Mitropoulos | May 4, 2026 | 46 hours |
+| Introduction to Artificial Intelligence | IBM SkillsBuild | March 30, 2026 | 1 hour |
+
+<p>
+  <a href="certificates/udemy-dsa-cpp.jpg"><img src="certificates/udemy-dsa-cpp.jpg" alt="Udemy certificate: Data Structures and Algorithms using C++" width="32%"></a>
+  <a href="certificates/udemy-beginning-cpp.jpg"><img src="certificates/udemy-beginning-cpp.jpg" alt="Udemy certificate: Beginning C++ Programming" width="32%"></a>
+  <a href="certificates/ibm-intro-to-ai.jpg"><img src="certificates/ibm-intro-to-ai.jpg" alt="IBM SkillsBuild certificate: Introduction to Artificial Intelligence" width="32%"></a>
+</p>
+
+Click a certificate to see it full size.
