@@ -32,3 +32,7 @@ I'm a student developer. I build web applications with **PHP, MySQL and JavaScri
 </p>
 
 Click a certificate to see it full size.
+
+### 📚 Currently learning
+
+- **The Complete Full-Stack Web Development Bootcamp** on Udemy, by Dr. Angela Yu (50 hours). Finishing in December 2026.
