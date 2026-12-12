@@ -21,14 +21,16 @@ I'm a student developer. I build web applications with **PHP, MySQL and JavaScri
 
 | Course | Issued by | Completed | Length |
 | --- | --- | --- | --- |
+| Namaste JavaScript | NamasteDev · Akshay Saini | – | – |
 | Data Structures and Algorithms: Deep Dive into DSA using C++ | Udemy · Himayatullah Sharief | April 15, 2026 | 50 hours |
 | Beginning C++ Programming: From Beginner to Beyond · [verify](https://www.udemy.com/certificate/UC-4b849988-6cef-49df-b450-f63d2f45e862/) | Udemy · Tim Buchalka's Learn Programming Academy, Dr. Frank Mitropoulos | May 4, 2026 | 46 hours |
 | Introduction to Artificial Intelligence | IBM SkillsBuild | March 30, 2026 | 1 hour |
 
 <p>
-  <a href="certificates/udemy-dsa-cpp.jpg"><img src="certificates/udemy-dsa-cpp.jpg" alt="Udemy certificate: Data Structures and Algorithms using C++" width="32%"></a>
-  <a href="certificates/udemy-beginning-cpp.jpg"><img src="certificates/udemy-beginning-cpp.jpg" alt="Udemy certificate: Beginning C++ Programming" width="32%"></a>
-  <a href="certificates/ibm-intro-to-ai.jpg"><img src="certificates/ibm-intro-to-ai.jpg" alt="IBM SkillsBuild certificate: Introduction to Artificial Intelligence" width="32%"></a>
+  <a href="certificates/namastedev-namaste-javascript.jpg"><img src="certificates/namastedev-namaste-javascript.jpg" alt="NamasteDev certificate: Namaste JavaScript" width="24%"></a>
+  <a href="certificates/udemy-dsa-cpp.jpg"><img src="certificates/udemy-dsa-cpp.jpg" alt="Udemy certificate: Data Structures and Algorithms using C++" width="24%"></a>
+  <a href="certificates/udemy-beginning-cpp.jpg"><img src="certificates/udemy-beginning-cpp.jpg" alt="Udemy certificate: Beginning C++ Programming" width="24%"></a>
+  <a href="certificates/ibm-intro-to-ai.jpg"><img src="certificates/ibm-intro-to-ai.jpg" alt="IBM SkillsBuild certificate: Introduction to Artificial Intelligence" width="24%"></a>
 </p>
 
 Click a certificate to see it full size.
