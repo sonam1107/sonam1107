@@ -21,8 +21,8 @@ I'm a student developer. I build web applications with **PHP, MySQL and JavaScri
 
 | Course | Issued by | Completed | Length |
 | --- | --- | --- | --- |
-| Data Structures and Algorithms: Deep Dive into DSA using C++ · [verify](https://ude.my/UC-79620fae-c201-4f52-ba2f-c7a08a26f154) | Udemy · Himayatullah Sharief | April 15, 2026 | 50 hours |
-| Beginning C++ Programming: From Beginner to Beyond | Udemy · Tim Buchalka's Learn Programming Academy, Dr. Frank Mitropoulos | May 4, 2026 | 46 hours |
+| Data Structures and Algorithms: Deep Dive into DSA using C++ | Udemy · Himayatullah Sharief | April 15, 2026 | 50 hours |
+| Beginning C++ Programming: From Beginner to Beyond · [verify](https://www.udemy.com/certificate/UC-4b849988-6cef-49df-b450-f63d2f45e862/) | Udemy · Tim Buchalka's Learn Programming Academy, Dr. Frank Mitropoulos | May 4, 2026 | 46 hours |
 | Introduction to Artificial Intelligence | IBM SkillsBuild | March 30, 2026 | 1 hour |
 
 <p>
